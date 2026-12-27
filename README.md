@@ -69,7 +69,7 @@ We read all this in the code and in the tables of the program.
 One command, on Linux, with your own disc (USA version, SLUS-01464). It needs `python3`, `git`, `curl`, `patch`, `clang` and `llvm`.
 
 ```bash
-git clone https://github.com/FrankTheRagnetto/super-shot-soccer-decomp
+git clone https://github.com/the151universe/super-shot-soccer-decomp
 cd super-shot-soccer-decomp
 ./check.sh "/path/to/Super Shot Soccer (USA).cue"
 ```
@@ -99,7 +99,7 @@ Nobody has to trust the AI, or us: a file gets in only when its bytes are identi
 
 ## Friends and neighbours
 
-- **[Colin McRae Rally 2.0, decompiled](https://github.com/FrankTheRagnetto/colin-mcrae-rally-2-decomp):** our other one. Its rivals are neural networks, in a game from 2000.
+- **[Colin McRae Rally 2.0, decompiled](https://github.com/the151universe/colin-mcrae-rally-2-decomp):** our other one. Its rivals are neural networks, in a game from 2000.
 - [maspsx](https://github.com/mkst/maspsx), [old-gcc](https://github.com/decompals/old-gcc), [splat](https://github.com/ethteck/splat): nothing here would exist without them.
 
 Found something odd in the code, or made a mod? Open an issue, I want to see it.
